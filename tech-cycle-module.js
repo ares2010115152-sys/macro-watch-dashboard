@@ -219,7 +219,7 @@
     section.innerHTML = `
       <div class="section-head page-head">
         <div><p class="eyebrow">AI Earnings Slope Monitor</p><h2 id="techCycleTitle">科技环比业绩增速与见顶预测</h2></div>
-        <span class="pill">数据核验：2026-11-14 · 权重为主观情景</span>
+        <span class="pill">数据核验：2026-11-27 · 权重为主观情景</span>
       </div>
       <div class="tech-hero">
         <img src="./tech-earnings-cycle.png" alt="AI硬件产业链业绩周期传导视觉图" />
@@ -227,12 +227,12 @@
           <p class="eyebrow">核心结论</p>
           <h3>第二浪仍在，但高实际利率与加息预期下只能靠盈利、不能再靠估值</h3>
           <p>存储的极端环比增速大概率已经过去，光模块、ASIC和AI服务器仍在增长。美联储维持充裕准备金让融资管道暂时平稳，但准备金管理不是QE，无法压住期限溢价；股票顶部要等盈利上修停止、CCC信用继续恶化和强财报不再推动股价。</p>
-          <div class="tech-hero-kpis"><span>长债：30Y 5.47%，仍在压力区</span><span>管道：SOFR-IORB 0bp</span><span>基准顶部：2027 Q2-Q3</span></div>
+          <div class="tech-hero-kpis"><span>长债：30Y 5.323%，仍在压力区</span><span>管道：SOFR-IORB 0bp</span><span>基准顶部：2027 Q2-Q3</span></div>
         </div>
       </div>
       <section class="cycle-callout">
-        <div class="cycle-callout-head"><div><p class="eyebrow">REGIME SHIFT</p><h3>长端高压、弱信用恶化，硬件进入盈利验证阶段</h3><p>11月13日30年美债5.47%、10年期5.15%，较10月9日回落但长端仍高压；11月12日CCC利差1314bp继续走阔，10月CPI超预期又推升12月加息预期。但SOFR 3.90%与IORB 3.90%持平、央行回购代理用量极低，暂不支持雷曼判断。下一步看盈利预测、现金流覆盖和强财报后的价格反应。</p></div><div class="cycle-score">45%<small>2027 Q2-Q3顶部情景权重</small></div></div>
-        <div class="cycle-facts"><div class="cycle-fact"><b>价格层</b><span>纳指11月13日收于25,136.27点，较10月12日回落约7.7%；台积电10月营收同比59.7%创新高，股价与基本面出现背离。</span></div><div class="cycle-fact"><b>管道层</b><span>SOFR-IORB 0bp，H.4.1回购代理约500万美元，尚未确认美元融资失灵。</span></div><div class="cycle-fact"><b>信用层</b><span>HY利差320bp、CCC利差1314bp；弱信用恶化比股指更值得跟踪。</span></div></div>
+        <div class="cycle-callout-head"><div><p class="eyebrow">REGIME SHIFT</p><h3>长端高压、弱信用恶化，硬件进入盈利验证阶段</h3><p>11月27日30年美债5.323%（+7.55bp）、10年期4.931%（+9.74bp），长端重回压力区；11月26日CCC利差1417bp、处有记录以来最高分位，核心PCE 3.3%把12月加息定价推至99%+。但SOFR 3.95%与IORB基本持平、央行回购代理用量极低，暂不支持雷曼判断。11/23黄仁勋复职与11/27政策脉冲推动股票反弹，但股债背离说明这是估值修复而非景气重启。</p></div><div class="cycle-score">45%<small>2027 Q2-Q3顶部情景权重</small></div></div>
+        <div class="cycle-facts"><div class="cycle-fact"><b>价格层</b><span>纳指11月27日收24,129.50点（全周+6.68%），11/20曾单日−5.28%；台积电10月营收同比59.7%创新高，股价与基本面在剧烈震荡中出现背离。</span></div><div class="cycle-fact"><b>管道层</b><span>SOFR-IORB 0bp，H.4.1回购代理约500万美元，尚未确认美元融资失灵。</span></div><div class="cycle-fact"><b>信用层</b><span>HY利差372bp、CCC利差1417bp（历史极值）；弱信用尾部恶化比股指反弹更值得跟踪。</span></div></div>
       </section>
       <div class="window-grid">
         <section class="window-panel"><p class="eyebrow">SECOND-WAVE PATH</p><h4>第二浪后续路径概率</h4>${restartWindows.map((item) => `<div class="window-row"><b>${item.window}</b><span>${item.note}</span><strong>${item.probability}%</strong></div>`).join("")}</section>
