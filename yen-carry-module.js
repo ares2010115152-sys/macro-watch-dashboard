@@ -131,8 +131,8 @@
     section.className = "view";
     section.setAttribute("aria-labelledby", "carryTitle");
     section.innerHTML = `
-      <div class="section-head page-head"><div><p class="eyebrow">Yen Carry Reversal</p><h2 id="carryTitle">日元套息反转条件监控</h2></div><span class="pill">2026-11-27核验 · 旧观测退出评分</span></div>
-      <div class="ashare-hero carry-hero"><div><p class="eyebrow">核心判断</p><h3>日银已加息，但套息强平仍未确认</h3><p>日银政策利率维持1.25%、10年日债回落至2.87%，USD/JPY反而逼近160，SOFR-IORB回到0bp，日本财务省已口头警示汇率单边波动。掉期市场定价12月前再加息概率约87%，但日元尚未快速升值，套息强平仍未确认；要把日元急升、日债与美元融资异常同时看到，才可从“预警”升级为跨市场强平。旧的寿险、GPIF及主观评分仅保留历史参考。</p></div><div class="heat-score"><span>主观情景权重</span><strong id="carryScore">--</strong><em id="carryStatus">计算中</em></div></div>
+      <div class="section-head page-head"><div><p class="eyebrow">Yen Carry Reversal</p><h2 id="carryTitle">日元套息反转条件监控</h2></div><span class="pill">2026-12-10核验 · 旧观测退出评分</span></div>
+      <div class="ashare-hero carry-hero"><div><p class="eyebrow">核心判断</p><h3>日元跌破160逼近上沿，但套息强平仍未确认</h3><p>日银政策利率维持1.25%、10年日债12月9日回落至2.65%（受日股下跌避险买盘推动），而USD/JPY升至161.17、已站上160并触及本轮区间上沿；2年期日债1.82%已高于政策利率57bp，曲线前端在定价日银继续加息（12月18日会议市场定价约65%）。SOFR-IORB仅+1bp、央行互换1.18亿美元仍在零附近，尚未确认跨市场强平；要把日元急升、日债与美元融资异常同时看到，才可从“预警”升级为强平。旧的寿险、GPIF及主观评分仅保留历史参考。</p></div><div class="heat-score"><span>主观情景权重</span><strong id="carryScore">--</strong><em id="carryStatus">计算中</em></div></div>
       <div class="carry-stage-strip" id="carryStageStrip"></div><div class="bubble-chain" id="carryLayerGrid"></div>
       <div class="split-layout"><section class="panel"><div class="section-head"><div><p class="eyebrow">Trigger Matrix</p><h3>触发器红绿灯</h3></div><span class="pill" id="carryReason">等待计算</span></div><div class="table-panel compact-table"><table><thead><tr><th>层级</th><th>指标</th><th>当前值</th><th>灯号</th><th>触发阈值</th><th>为什么看它</th></tr></thead><tbody id="carryTable"></tbody></table></div></section><section class="panel"><div class="section-head"><div><p class="eyebrow">Time Anchors</p><h3>三档出问题时间锚</h3></div></div><div class="history-list" id="carryAnchors"></div></section></div>
     `;

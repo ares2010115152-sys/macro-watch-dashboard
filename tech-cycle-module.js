@@ -71,14 +71,14 @@
       id: "chips",
       name: "AI芯片 / ASIC",
       icon: "GPU",
-      phase: "财报确认再加速",
+      phase: "ASIC再加速，GPU斜率放缓",
       phaseClass: "green",
-      earningsPeak: "2026 Q3-Q4仍未确认",
+      earningsPeak: "2027 Q1-Q2仍未确认",
       priceWindow: "2026 Q4-2027 Q2",
-      probability: 48,
+      probability: 46,
       confidence: "中高",
-      series: { labels: ["NV FY27Q1", "NV FY27Q2", "NV FY27Q3E", "AVGO FY26Q3", "AVGO FY26Q4E"], values: [20.0, 17.9, 12.2, 54.0, 29.9], actualCount: 4, source: "NVIDIA总收入；Broadcom AI半导体收入，E为公司指引中值" },
-      thesis: "英伟达Q2收入环比增长17.9%，Q3指引中值仍隐含约12.2%；博通Q3 AI半导体收入环比增长54%，Q4指引再隐含约29.9%。这组数据否定了“AI硬件景气已经坍塌”，但也显示GPU斜率温和放缓、ASIC仍在强加速，板块内部会继续分化。",
+      series: { labels: ["NV FY27Q1", "NV FY27Q2", "NV FY27Q3E", "AVGO FY26Q3", "AVGO FY26Q4"], values: [20.0, 17.9, 12.2, 54.0, 48.9], actualCount: 5, source: "NVIDIA总收入；Broadcom AI半导体收入。AVGO FY26Q4为12月9日盘后已披露实际值，E为公司指引中值" },
+      thesis: "博通FY26Q4（12月9日盘后）实际AI半导体收入223亿美元、同比+245%，环比约+48.9%，高于旧版按指引推算的29.9%，且XPU占AI收入约75%；FY27Q1指引AI半导体260亿、营收约387亿。英伟达Q3指引中值仍隐含约12.2%。这组数据再次否定“AI硬件景气已坍塌”，但GPU斜率温和放缓、ASIC强加速，板块内部继续分化。注意英伟达12月9日补交10-Q并披露ICFR重大缺陷，公司已不再依赖此前管理层内控评估结论与普华永道审计意见——这是治理而非景气问题，但会放大估值折价。",
       confirm: ["CSP资本开支停止上修", "AI芯片交付周期缩短", "龙头指引首次低于市场上沿"],
     },
     {
@@ -112,22 +112,48 @@
   ];
 
   const restartWindows = [
-    { window: "盈利硬扛", probability: 35, note: "订单与现金流继续上修、强财报获得买盘，仍可维持选择性第二浪" },
-    { window: "长端压顶", probability: 50, note: "30Y维持5.5%以上、CCC利差扩大，行情收缩到现金流最强的硬件龙头" },
-    { window: "融资事故", probability: 15, note: "SOFR-IORB持续升破20bp或央行回购显著使用，才从估值调整升级为去杠杆" },
+    { window: "盈利硬扛", probability: 40, note: "12月博通AI半导体+245%、台积电11月营收+63.5%显示订单与现金流仍在上修，强财报仍有买盘" },
+    { window: "长端压顶", probability: 45, note: "30Y 5.31%已回到5.5%阈值下方，但CCC 1359bp仍高，行情收缩到现金流最强的硬件龙头" },
+    { window: "融资事故", probability: 15, note: "SOFR-IORB持续升破20bp、或H.4.1回购代理用量（12月2日周均211亿）持续放大，才升级为去杠杆" },
   ];
 
   const peakWindows = [
-    { window: "2026 Q4-2027 Q1", probability: 40, note: "30Y持续高于5.5%、CCC继续走阔，强财报后股价不再创新高" },
-    { window: "2027年Q2-Q3", probability: 45, note: "基准情景：融资管道仍稳，股价领先资本开支和盈利斜率一至两个季度见顶" },
-    { window: "2027年Q4以后", probability: 15, note: "30Y回到5.2%下方，AI收入和现金流追上资本开支" },
+    { window: "2026 Q4-2027 Q1", probability: 25, note: "12月云厂商Q3指引未降、博通与台积电数据再超预期，提前见顶的证据减弱，权重由40%下调" },
+    { window: "2027年Q2-Q3", probability: 45, note: "基准情景：融资管道仍稳，股价领先资本开支和盈利斜率一至两个季度见顶；与中金产业时钟转入拼回报的时点吻合" },
+    { window: "2027年Q4以后", probability: 30, note: "德银19次周期类比指向2028年5月前后；若30Y回到5.2%下方且AI现金流追上资本开支，尾部情景权重由15%上调" },
   ];
 
   const analogs = [
     { cycle: "2000互联网", first: "首轮急跌约35%", restart: "约2个月后反弹约41%-43%", top: "反弹未创新高，随后继续长期下行", lesson: "只有价格反弹、盈利预期继续下修时，是熊市陷阱" },
     { cycle: "2021半导体", first: "首次见顶后回撤约23%", restart: "约3个月后由缺芯与业绩兑现推动", top: "约5个月后形成第二高点", lesson: "高景气延续可产生M顶，但第二浪宽度通常收窄" },
     { cycle: "2021-22光伏", first: "首次见顶后最大回撤约26%", restart: "2022年4月重启", top: "2022年8月再创新高后见顶", lesson: "技术升级与需求上修能推新高，产能过剩决定最终顶部" },
+    { cycle: "德银19次GPT类周期（2026-12-02）", first: "样本平均跨度5.42年", restart: "五项预警已触发三项", top: "按均值推算约2028年5月", lesson: "技术扩散周期的股票顶部平均落在第5.42年；单一样本不代表本轮必然复制，但说明技术周期本身尚未到典型终点" },
   ];
+
+  // 双时钟框架：德银"股票时钟"与中金"产业时钟"（2026-12-10 新增）
+  const dualClock = {
+    stockClock: {
+      source: "德意志银行 2026-12-02 报告：AI 产业周期与历史上19次GPT类技术周期的类比",
+      samples: 19,
+      avgCycleYears: 5.42,
+      impliedNextTop: "2028-05-01",
+      warningsTriggered: 3,
+      warningsTotal: 5,
+      note: "德银把本轮AI与历史上19次通用技术扩散周期类比：平均跨度5.42年，按此推算下一轮股票顶部落在2028年5月前后。五项预警已触发三项——这是'技术还年轻'的量化依据，但'交易已见老'的部分由中金时钟承担。",
+      caveat: "该规律为历史类比推算、非一手统计承诺；样本仅19次，且每个周期的货币与监管环境不可复制，需以原文核实。",
+    },
+    industryClock: {
+      source: "中金公司 2026-11-23「周期两段论」：AI 产业周期从拼规模转向拼效率拼回报",
+      stage1: "拼规模：资本开支驱动、收入增速优先、ROIC被资本开支稀释",
+      stage2: "拼效率拼回报：边际ROIC与自由现金流成为定价锚",
+      marginalRoic: 6,
+      wacc: 10,
+      note: "中金两段论指出产业时钟已从第一段（拼规模）进入第二段（拼效率拼回报）：边际ROIC约6%已低于WACC约10%，意味着新增一美元资本开支在毁灭而非创造价值。产业时钟不决定股价哪天见顶，但决定见顶之后是估值压缩还是盈利塌陷。",
+      caveat: "边际ROIC/WACC为研报口径、非公司披露值，需以中金原文核实；不同机构对AI资本开支的资本化与折旧假设差异很大。",
+    },
+    tension: "两个时钟的张力：德银说'技术周期还年轻、顶部在2028'，中金说'产业已从拼规模转入拼回报'。二者并不矛盾——股票时钟衡量估值扩张还能持续多久，产业时钟衡量扩张的质量是否还值得给高估值。12月的实际数据（博通FY26Q4 AI半导体+245%、台积电11月营收+63.5%）支持德银的'技术还年轻'，而云厂商指引未降但回报率未改善支持中金的'拼回报'。",
+  };
+
 
   function spark(series) {
     const { values, labels, actualCount, source } = series;
@@ -184,7 +210,19 @@
       .cycle-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.cycle-fact{border:1px solid rgba(232,226,211,.1);background:#10120f;padding:12px}.cycle-fact b{display:block;color:var(--soft);margin-bottom:6px}.cycle-fact span{font-size:11px;line-height:1.55;color:var(--muted)}
       .window-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}.window-panel{border:1px solid var(--line);background:var(--surface);padding:17px}.window-panel h4{margin-bottom:12px}.window-row{display:grid;grid-template-columns:105px 1fr 46px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid rgba(232,226,211,.08)}.window-row:last-child{border-bottom:0}.window-row b{font-size:12px}.window-row span{font-size:11px;color:var(--muted);line-height:1.45}.window-row strong{color:var(--gold);text-align:right}
       .analog-table{overflow:auto;border:1px solid var(--line);margin-bottom:16px}.analog-table table{min-width:900px;width:100%;border-collapse:collapse;background:#10120f}.analog-table th,.analog-table td{padding:12px;border-bottom:1px solid rgba(232,226,211,.08);text-align:left;font-size:12px}.analog-table th{color:var(--muted)}.analog-table td{color:var(--soft)}
-      @media(max-width:900px){.tech-grid,.window-grid{grid-template-columns:1fr}.cycle-facts{grid-template-columns:1fr}.cycle-callout-head{display:grid}.cycle-score{text-align:left}.tech-hero-copy{padding:28px 22px}.tech-hero{min-height:430px}.tech-hero img{opacity:.35}.tech-hero-copy h3{font-size:25px}}
+      .dual-clock{border:1px solid var(--line);background:var(--surface);padding:20px;margin-bottom:16px;display:grid;gap:16px}
+      .dual-clock-head{display:flex;justify-content:space-between;gap:20px;align-items:start}.dual-clock-head h3{font-size:23px;line-height:1.35}
+      .dual-clock-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+      .dual-clock-grid article{border:1px solid var(--line);background:#10120f;padding:16px;display:grid;gap:10px}
+      .dual-clock-grid h4{font-size:16px;line-height:1.4}
+      .clock-stock{border-color:rgba(108,168,182,.34)!important}.clock-industry{border-color:rgba(215,173,83,.34)!important}
+      .clock-kpi{display:flex;align-items:baseline;gap:8px}.clock-kpi b{color:var(--gold);font-size:26px;font-weight:900}.clock-kpi small{color:var(--muted);font-size:11px}
+      .clock-industry .clock-kpi b{color:var(--blue);font-size:21px}
+      .dual-clock-grid p{font-size:12px;color:var(--soft);line-height:1.7}
+      .clock-warn{display:flex;justify-content:space-between;gap:10px;align-items:center;border:1px solid rgba(232,226,211,.1);background:#11130f;padding:9px 11px;font-size:11px;color:var(--muted)}.clock-warn b{color:var(--gold);font-size:13px}
+      .clock-cav{display:block;color:var(--muted);font-size:10px;line-height:1.6;border-top:1px solid rgba(232,226,211,.09);padding-top:8px}
+      .dual-clock-tension{border:1px solid rgba(215,173,83,.3);background:rgba(215,173,83,.06);padding:14px;color:var(--soft);font-size:13px;line-height:1.75}.dual-clock-tension strong{color:var(--gold)}
+      @media(max-width:900px){.dual-clock-grid{grid-template-columns:1fr}.dual-clock-head{display:grid}.tech-grid,.window-grid{grid-template-columns:1fr}.cycle-facts{grid-template-columns:1fr}.cycle-callout-head{display:grid}.cycle-score{text-align:left}.tech-hero-copy{padding:28px 22px}.tech-hero{min-height:430px}.tech-hero img{opacity:.35}.tech-hero-copy h3{font-size:25px}}
     `;
     document.head.appendChild(style);
   }
@@ -219,22 +257,30 @@
     section.innerHTML = `
       <div class="section-head page-head">
         <div><p class="eyebrow">AI Earnings Slope Monitor</p><h2 id="techCycleTitle">科技环比业绩增速与见顶预测</h2></div>
-        <span class="pill">数据核验：2026-11-27 · 权重为主观情景</span>
+        <span class="pill">数据核验：2026-12-10 · 权重为主观情景</span>
       </div>
       <div class="tech-hero">
         <img src="./tech-earnings-cycle.png" alt="AI硬件产业链业绩周期传导视觉图" />
         <div class="tech-hero-copy">
           <p class="eyebrow">核心结论</p>
-          <h3>第二浪仍在，但高实际利率与加息预期下只能靠盈利、不能再靠估值</h3>
-          <p>存储的极端环比增速大概率已经过去，光模块、ASIC和AI服务器仍在增长。美联储维持充裕准备金让融资管道暂时平稳，但准备金管理不是QE，无法压住期限溢价；股票顶部要等盈利上修停止、CCC信用继续恶化和强财报不再推动股价。</p>
-          <div class="tech-hero-kpis"><span>长债：30Y 5.323%，仍在压力区</span><span>管道：SOFR-IORB 0bp</span><span>基准顶部：2027 Q2-Q3</span></div>
+          <h3>两个时钟给出不同答案：技术还年轻，交易已见老</h3>
+          <p>德银12月2日把本轮AI与历史上19次通用技术周期类比，平均跨度5.42年、推算下一轮顶部在2028年5月前后，五项预警已触发三项；中金11月23日两段论则指出产业已从「拼规模」转入「拼效率拼回报」，边际ROIC约6%低于WACC约10%。12月的实际数据两边都支持：博通FY26Q4 AI半导体同比+245%、台积电11月营收同比+63.5%证明技术周期未老；而云厂商指引未降、回报率未改善说明定价函数已变。</p>
+          <div class="tech-hero-kpis"><span>长债：30Y 5.31%，回到5.5%阈值下方</span><span>管道：SOFR-IORB +1bp</span><span>新信号：H.4.1回购代理周均211亿</span><span>基准顶部：2027 Q2-Q3</span></div>
         </div>
       </div>
       <section class="cycle-callout">
-        <div class="cycle-callout-head"><div><p class="eyebrow">REGIME SHIFT</p><h3>长端高压、弱信用恶化，硬件进入盈利验证阶段</h3><p>11月27日30年美债5.323%（+7.55bp）、10年期4.931%（+9.74bp），长端重回压力区；11月26日CCC利差1417bp、处有记录以来最高分位，核心PCE 3.3%把12月加息定价推至99%+。但SOFR 3.95%与IORB基本持平、央行回购代理用量极低，暂不支持雷曼判断。11/23黄仁勋复职与11/27政策脉冲推动股票反弹，但股债背离说明这是估值修复而非景气重启。</p></div><div class="cycle-score">45%<small>2027 Q2-Q3顶部情景权重</small></div></div>
-        <div class="cycle-facts"><div class="cycle-fact"><b>价格层</b><span>纳指11月27日收24,129.50点（全周+6.68%），11/20曾单日−5.28%；台积电10月营收同比59.7%创新高，股价与基本面在剧烈震荡中出现背离。</span></div><div class="cycle-fact"><b>管道层</b><span>SOFR-IORB 0bp，H.4.1回购代理约500万美元，尚未确认美元融资失灵。</span></div><div class="cycle-fact"><b>信用层</b><span>HY利差372bp、CCC利差1417bp（历史极值）；弱信用尾部恶化比股指反弹更值得跟踪。</span></div></div>
+        <div class="cycle-callout-head"><div><p class="eyebrow">REGIME SHIFT</p><h3>加息落地后长端回落，但回购代理用量出现异常跳升</h3><p>12月9日FOMC全票加息25bp至4.00%–4.25%（年内第二次），点阵图把2027年末中值上移至4.6%。加息落地后长端反而回落：10Y 4.92%（−9bp）、30Y 5.31%（−6bp），回到5.5%情景阈值下方，说明鹰派已被提前定价。CCC利差12月8日1359bp，较11月26日1417bp极值收窄58bp但仍高于1100bp阶段线。最需要警惕的是H.4.1「repo agreements others」从11月11日的500万美元跳至12月2日周三的26亿、周均211亿——这是本轮首次出现央行回购代理用量显著放大，需以纽约联储SRF操作公告核实。SOFR 3.91%对IORB 3.90%仍仅+1bp，且12月10日起IORB已升至4.15%，加息后第一个可比读数要看12月11日。</p></div><div class="cycle-score">45%<small>2027 Q2-Q3顶部情景权重</small></div></div>
+        <div class="cycle-facts"><div class="cycle-fact"><b>价格层</b><span>纳指12月9日收24,063.38点（+0.16%），决议后一度跌超1%再V形拉回；费半+3.29%报9228.14、存储股大涨，而科技七巨头−1.04%、微软−3.98%。台积电11月营收同比+63.5%创历年同期新高。指数平稳掩盖了算力内部剧烈分化。</span></div><div class="cycle-fact"><b>管道层</b><span>SOFR-IORB +1bp，价格管道未失灵；但H.4.1回购代理周均211亿（上周仅0.16亿），为本轮首次显著放大，需持续跟踪是否为月末季节性。</span></div><div class="cycle-fact"><b>信用层</b><span>HY利差360bp（12月8日）、CCC利差1359bp；弱信用尾部虽从极值小幅收窄，仍是比股指反弹更值得跟踪的信号。</span></div></div>
       </section>
       <div class="window-grid">
+      <section class="dual-clock">
+        <div class="dual-clock-head"><div><p class="eyebrow">DUAL CLOCK · 12月新增框架</p><h3>股票时钟 vs 产业时钟：技术还年轻，交易已见老</h3></div><span class="pill">德银 2026-12-02 · 中金 2026-11-23</span></div>
+        <div class="dual-clock-grid">
+          <article class="clock-stock"><p class="eyebrow">STOCK CLOCK</p><h4>德银：19次技术周期类比</h4><div class="clock-kpi"><b>${dualClock.stockClock.avgCycleYears}</b><small>年 · 历史平均跨度</small></div><p>${dualClock.stockClock.note}</p><div class="clock-warn"><span>五项预警已触发</span><b>${dualClock.stockClock.warningsTriggered} / ${dualClock.stockClock.warningsTotal}</b></div><small class="clock-cav">${dualClock.stockClock.caveat}</small></article>
+          <article class="clock-industry"><p class="eyebrow">INDUSTRY CLOCK</p><h4>中金：周期两段论</h4><div class="clock-kpi"><b>${dualClock.industryClock.marginalRoic}% &lt; ${dualClock.industryClock.wacc}%</b><small>边际ROIC vs WACC</small></div><p>${dualClock.industryClock.note}</p><div class="clock-warn"><span>已从拼规模转入</span><b>拼效率拼回报</b></div><small class="clock-cav">${dualClock.industryClock.caveat}</small></article>
+        </div>
+        <div class="dual-clock-tension"><strong>两个时钟的张力：</strong>${dualClock.tension}</div>
+      </section>
         <section class="window-panel"><p class="eyebrow">SECOND-WAVE PATH</p><h4>第二浪后续路径概率</h4>${restartWindows.map((item) => `<div class="window-row"><b>${item.window}</b><span>${item.note}</span><strong>${item.probability}%</strong></div>`).join("")}</section>
         <section class="window-panel"><p class="eyebrow">FINAL PEAK WINDOW</p><h4>最终顶部时间概率</h4>${peakWindows.map((item) => `<div class="window-row"><b>${item.window}</b><span>${item.note}</span><strong>${item.probability}%</strong></div>`).join("")}</section>
       </div>
@@ -259,7 +305,7 @@
         <div class="tech-matrix"><table><thead><tr><th>顺序</th><th>环节</th><th>当前阶段</th><th>斜率峰值</th><th>价格风险窗</th><th>需要证伪的核心变量</th></tr></thead><tbody>
           ${sectors.map((sector, index) => `<tr><td>${index + 1}</td><td><strong>${sector.name}</strong></td><td>${sector.phase}</td><td>${sector.earningsPeak}</td><td>${sector.priceWindow}</td><td>${sector.confirm[0]}</td></tr>`).join("")}
         </tbody></table></div>
-        <div class="tech-method"><strong>口径说明：</strong>光模块采用Lumentum代表性公司收入，存储采用Micron公司收入，高阶PCB已披露季度采用沪电股份(002463)单季营收环比（2026三季报，10月27日披露；行业交叉核验来自国金证券研报与TPCA，非一手来源、需核实原文）。卡片内「中期展望」另列高盛（2026-08-05，11-09重申）、摩根士丹利、Jefferies（2026-09）与Prismark的2027/2028预测，均为卖方或第三方预测、非一手来源、需核实原文，与已披露财报分列、不混算。带E的季度为公司指引中值或行业模型。PCB已披露端不再填预测柱（Q4尚未结束）；见顶风险衡量的是盈利斜率与供需拐点，不是2026年股价回撤幅度。时间概率是基于当前价格结构、盈利斜率、利率和历史M顶样本的情景权重，不是确定日期。只有“财报强但股价不涨、下一季预测停止上修、存货或应收快于收入”三类信号至少出现两类，才从预测窗口升级为顶部确认。</div>
+        <div class="tech-method"><strong>口径说明：</strong>光模块采用Lumentum代表性公司收入，存储采用Micron公司收入，高阶PCB已披露季度采用沪电股份(002463)单季营收环比（2026三季报，10月27日披露；行业交叉核验来自国金证券研报与TPCA，非一手来源、需核实原文）。卡片内「中期展望」另列高盛（2026-08-05，11-09重申）、摩根士丹利、Jefferies（2026-09）与Prismark的2027/2028预测，均为卖方或第三方预测、非一手来源、需核实原文，与已披露财报分列、不混算。带E的季度为公司指引中值或行业模型。12月新增「双时钟」面板：德银2026-12-02的19次GPT类技术周期类比与中金2026-11-23的「周期两段论」均为研报口径、非一手来源、需核实原文，两者分别刻画股票估值周期与产业回报周期，不可混为同一时间轴。PCB已披露端不再填预测柱（Q4尚未结束）；见顶风险衡量的是盈利斜率与供需拐点，不是2026年股价回撤幅度。时间概率是基于当前价格结构、盈利斜率、利率和历史M顶样本的情景权重，不是确定日期。只有“财报强但股价不涨、下一季预测停止上修、存货或应收快于收入”三类信号至少出现两类，才从预测窗口升级为顶部确认。</div>
       </section>`;
     const entrySection = document.getElementById("entry");
     entrySection?.parentElement?.insertBefore(section, entrySection);
