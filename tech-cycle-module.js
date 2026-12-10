@@ -257,15 +257,15 @@
     section.innerHTML = `
       <div class="section-head page-head">
         <div><p class="eyebrow">AI Earnings Slope Monitor</p><h2 id="techCycleTitle">科技环比业绩增速与见顶预测</h2></div>
-        <span class="pill">数据核验：2026-12-10 · 权重为主观情景</span>
+        <span class="pill">数据核验：2026-12-10 · 纳入华泰11/28 · 权重为主观情景</span>
       </div>
       <div class="tech-hero">
         <img src="./tech-earnings-cycle.png" alt="AI硬件产业链业绩周期传导视觉图" />
         <div class="tech-hero-copy">
           <p class="eyebrow">核心结论</p>
           <h3>两个时钟给出不同答案：技术还年轻，交易已见老</h3>
-          <p>德银12月2日把本轮AI与历史上19次通用技术周期类比，平均跨度5.42年、推算下一轮顶部在2028年5月前后，五项预警已触发三项；中金11月23日两段论则指出产业已从「拼规模」转入「拼效率拼回报」，边际ROIC约6%低于WACC约10%。12月的实际数据两边都支持：博通FY26Q4 AI半导体同比+245%、台积电11月营收同比+63.5%证明技术周期未老；而云厂商指引未降、回报率未改善说明定价函数已变。</p>
-          <div class="tech-hero-kpis"><span>长债：30Y 5.31%，回到5.5%阈值下方</span><span>管道：SOFR-IORB +1bp</span><span>新信号：H.4.1回购代理周均211亿</span><span>基准顶部：2027 Q2-Q3</span></div>
+          <p>德银12月2日把本轮AI与历史上19次通用技术周期类比，平均跨度5.42年、推算下一轮顶部在2028年5月前后，五项预警已触发三项；中金11月23日两段论则指出产业已从「拼规模」转入「拼效率拼回报」，边际ROIC约6%低于WACC约10%。12月的实际数据两边都支持：博通FY26Q4 AI半导体同比+245%、台积电11月营收同比+63.5%证明技术周期未老；而云厂商指引未降、回报率未改善说明定价函数已变。华泰11/28《谋定后动，先守后攻》补上第三个维度——<b>三约束</b>：融资约束（五大云厂capex已相当于经营现金流的97%、CoreWeave无担保债融资成本超15%）、建设约束（美国11州未开工规划容量占全美33%、未来5年电力缺口或达5–16GW/年、并网排队最长4年）、回报约束（项目ROIC由10%降至9.6%、企业渗透率仅24.6%）。华泰的判断是「AI企业资本开支增速同比或见顶回落」，与本页「增速顶2026Q4、规模顶2027Q2」方向一致，但<b>三约束改的是节奏与结构，不是把景气顶提前</b>。</p>
+          <div class="tech-hero-kpis"><span>长债：30Y 5.31%，回到5.5%阈值下方</span><span>管道：SOFR-IORB +1bp</span><span>新信号：H.4.1回购代理周均211亿</span><span>华泰三约束：融资97%／建设33%／ROIC 9.6%</span><span>公募AI仓位：2Q26 60.22%</span><span>基准顶部：2027 Q2-Q3</span></div>
         </div>
       </div>
       <section class="cycle-callout">
@@ -280,6 +280,18 @@
           <article class="clock-industry"><p class="eyebrow">INDUSTRY CLOCK</p><h4>中金：周期两段论</h4><div class="clock-kpi"><b>${dualClock.industryClock.marginalRoic}% &lt; ${dualClock.industryClock.wacc}%</b><small>边际ROIC vs WACC</small></div><p>${dualClock.industryClock.note}</p><div class="clock-warn"><span>已从拼规模转入</span><b>拼效率拼回报</b></div><small class="clock-cav">${dualClock.industryClock.caveat}</small></article>
         </div>
         <div class="dual-clock-tension"><strong>两个时钟的张力：</strong>${dualClock.tension}</div>
+      </section>
+      <section class="dual-clock">
+        <div class="dual-clock-head"><div><p class="eyebrow">THREE CONSTRAINTS · 华泰 2026-11-28</p><h3>三约束：融资、建设、回报——改的是节奏与结构，不是把景气顶提前</h3></div><span class="pill">华泰证券《谋定后动，先守后攻》</span></div>
+        <div class="dual-clock-grid">
+          <article class="clock-stock"><p class="eyebrow">① 融资约束</p><h4>钱从哪里来：决定 capex 总量与增速</h4><div class="clock-kpi"><b>97%</b><small>五大云厂 capex / 经营现金流</small></div><p>大型云厂商（微软／谷歌等）现金流强、融资成本低，但五大云厂商 Capex／经营现金流比例已达 97%；新型云厂商（CoreWeave 等）外部融资依赖度高，<b>CoreWeave 无担保债券融资成本超过 15%</b>。融资渠道多元化，云厂商融资成本与信用分化。</p><small class="clock-cav">与中金「capex/经营现金流 97.4%」指向同一事实但数值口径不同（97% vs 97.4%，不可互换）；卖方研报口径、非一手来源、需核实原文。</small></article>
+          <article class="clock-industry"><p class="eyebrow">② 建设约束</p><h4>项目能否落地：决定 capex 兑现节奏</h4><div class="clock-kpi"><b>33%</b><small>美国 11 州未开工规划容量占比</small></div><p>审批：美国 11 州未开工规划容量占全美 33%（合计 138.1GW）；电力并网：美国未来 5 年电力供应缺口或达 <b>5–16GW/年</b>；工程建设：<b>并网排队最长 4 年</b>。全国口径：未开工规划 276.3GW（79.9%）、正在建设 69.6GW（20.1%）、在建＋规划 345.9GW。</p><small class="clock-cav">这是本页此前缺失的维度，与摩根士丹利「约 5GW 美国项目由 2028 推迟至 2029」方向一致但范围不同，不可相加。</small></article>
+        </div>
+        <div class="dual-clock-grid">
+          <article class="clock-stock"><p class="eyebrow">③ 回报约束</p><h4>投入能否产生回报：决定 capex 投向与盈利分配</h4><div class="clock-kpi"><b>10% → 9.6%</b><small>项目 ROIC（电力配套成本上升挤压）</small></div><p>投入效率：电力配套成本上升挤压项目 ROIC，由 10% 降至 9.6%，进而影响云厂商资本开支意愿；商业化兑现：<b>企业渗透率仅 24.6%</b>，ARR 环比 +45% 但增速放缓。</p><small class="clock-cav">与高盛「15% ROIC 需 2028–30 累计创造 1.42 万亿美元收入」、中金「边际 ROIC 6%」同属回报端，但各家折旧与资本化假设差异很大，不可相加。</small></article>
+          <article class="clock-industry"><p class="eyebrow">筹码维度</p><h4>公募 AI 仓位 60.22%：A 股筹码侧风险</h4><div class="clock-kpi"><b>60.22%</b><small>2Q26 公募 AI（电子及通信）仓位</small></div><p>2010 年以来历次抱团的仓位高点均分布在 20%–30% 附近，本轮大幅超越阈值。历史上抱团瓦解后仓位降约 <b>10 个百分点</b>、超配比例平均回落 <b>7 个百分点</b>、相关板块股价平均下跌约 <b>25%</b>；本轮起点更高，净值单位降幅或超越历史均值。3Q26 结构为<b>减仓部分存储、CPU 及传统光纤，加仓光连接与 PCB 等板级环节</b>，存储模组已转为低配。</p><small class="clock-cav">筹码方向不等于景气方向——公募减仓存储模组与美光年初至今 +159.16% 并存，本页不因筹码变化调整景气判断。60.22% 为电子及通信合计仓位口径，与其他机构 AI 仓位口径可能不同。</small></article>
+        </div>
+        <div class="dual-clock-tension"><strong>三约束与双时钟的关系：</strong>华泰的「交付确定性、盈利质量与现金交付关注度提升」与中金「拼效率拼回报」是同一判断的两种表述，但华泰新增了<b>建设约束</b>这一维度——它解释了为什么「指引未降」与「落地受阻」可以同时成立，也解释了摩根大通上修 2027 增速与彭博下调新云预测为何不矛盾（前者看总量与硬件口径、后者看公司层面预期与政策敏感环节）。华泰同时明确「AI 企业资本开支增速同比或见顶回落」，与本页「增速顶 2026Q4／规模顶 2027Q2」方向一致，但前者为四家云厂资本开支同比曲线、后者为模型推演，<b>不可直接等同</b>。情景权重维持 25/45/30 不变：三约束支持「结构行情 45%」而非改变它，回报约束对「深度出清 30%」的增量支持与既有中金、高盛口径重叠，不重复计入。</div>
       </section>
         <section class="window-panel"><p class="eyebrow">SECOND-WAVE PATH</p><h4>第二浪后续路径概率</h4>${restartWindows.map((item) => `<div class="window-row"><b>${item.window}</b><span>${item.note}</span><strong>${item.probability}%</strong></div>`).join("")}</section>
         <section class="window-panel"><p class="eyebrow">FINAL PEAK WINDOW</p><h4>最终顶部时间概率</h4>${peakWindows.map((item) => `<div class="window-row"><b>${item.window}</b><span>${item.note}</span><strong>${item.probability}%</strong></div>`).join("")}</section>
@@ -305,7 +317,7 @@
         <div class="tech-matrix"><table><thead><tr><th>顺序</th><th>环节</th><th>当前阶段</th><th>斜率峰值</th><th>价格风险窗</th><th>需要证伪的核心变量</th></tr></thead><tbody>
           ${sectors.map((sector, index) => `<tr><td>${index + 1}</td><td><strong>${sector.name}</strong></td><td>${sector.phase}</td><td>${sector.earningsPeak}</td><td>${sector.priceWindow}</td><td>${sector.confirm[0]}</td></tr>`).join("")}
         </tbody></table></div>
-        <div class="tech-method"><strong>口径说明：</strong>光模块采用Lumentum代表性公司收入，存储采用Micron公司收入，高阶PCB已披露季度采用沪电股份(002463)单季营收环比（2026三季报，10月27日披露；行业交叉核验来自国金证券研报与TPCA，非一手来源、需核实原文）。卡片内「中期展望」另列高盛（2026-08-05，11-09重申）、摩根士丹利、Jefferies（2026-09）与Prismark的2027/2028预测，均为卖方或第三方预测、非一手来源、需核实原文，与已披露财报分列、不混算。带E的季度为公司指引中值或行业模型。12月新增「双时钟」面板：德银2026-12-02的19次GPT类技术周期类比与中金2026-11-23的「周期两段论」均为研报口径、非一手来源、需核实原文，两者分别刻画股票估值周期与产业回报周期，不可混为同一时间轴。PCB已披露端不再填预测柱（Q4尚未结束）；见顶风险衡量的是盈利斜率与供需拐点，不是2026年股价回撤幅度。时间概率是基于当前价格结构、盈利斜率、利率和历史M顶样本的情景权重，不是确定日期。只有“财报强但股价不涨、下一季预测停止上修、存货或应收快于收入”三类信号至少出现两类，才从预测窗口升级为顶部确认。</div>
+        <div class="tech-method"><strong>口径说明：</strong>光模块采用Lumentum代表性公司收入，存储采用Micron公司收入，高阶PCB已披露季度采用沪电股份(002463)单季营收环比（2026三季报，10月27日披露；行业交叉核验来自国金证券研报与TPCA，非一手来源、需核实原文）。卡片内「中期展望」另列高盛（2026-08-05，11-09重申）、摩根士丹利、Jefferies（2026-09）与Prismark的2027/2028预测，均为卖方或第三方预测、非一手来源、需核实原文，与已披露财报分列、不混算。带E的季度为公司指引中值或行业模型。12月新增「双时钟」面板：德银2026-12-02的19次GPT类技术周期类比与中金2026-11-23的「周期两段论」均为研报口径、非一手来源、需核实原文，两者分别刻画股票估值周期与产业回报周期，不可混为同一时间轴。12月10日纳入华泰证券《谋定后动，先守后攻》（2026-11-28，梁雅静，SACNO.S0570523010006）新增「三约束」面板：融资约束（97%、15%）、建设约束（33%、5–16GW/年、4年、276.3GW/345.9GW）、回报约束（10%→9.6%、24.6%）与筹码维度（2Q26公募AI仓位60.22%、3Q26结构）；数据截至2026-10-27，为卖方研报、非一手来源、需核实原文，与中金（97.4%）、摩根士丹利（5GW推迟）、高盛（15% ROIC门槛）口径来源不同、不可相加。PCB已披露端不再填预测柱（Q4尚未结束）；见顶风险衡量的是盈利斜率与供需拐点，不是2026年股价回撤幅度。时间概率是基于当前价格结构、盈利斜率、利率和历史M顶样本的情景权重，不是确定日期。只有“财报强但股价不涨、下一季预测停止上修、存货或应收快于收入”三类信号至少出现两类，才从预测窗口升级为顶部确认。</div>
       </section>`;
     const entrySection = document.getElementById("entry");
     entrySection?.parentElement?.insertBefore(section, entrySection);
